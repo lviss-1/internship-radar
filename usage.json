@@ -16,8 +16,8 @@
  "day": "2026-11-29",
  "day_calls": 0,
  "budget_alert_day": "",
- "heartbeat_day": "2026-11-28",
+ "heartbeat_day": "2026-11-29",
  "alerts_sent": {
-  "board_down:ashby/f7d8749a-72d6-407c-bf98-292ea630c73a": "2026-11-29T07:00:28.845652+00:00"
+  "board_down:ashby/f7d8749a-72d6-407c-bf98-292ea630c73a": "2026-11-29T13:00:38.347420+00:00"
  }
 }
