@@ -641,7 +641,8 @@
    17.2,
    8.3,
    19.0,
-   7.5
+   7.5,
+   5.6
   ],
   "lever": [
    1.4,
@@ -698,7 +699,8 @@
    2.9,
    18.4,
    16.0,
-   18.2
+   18.2,
+   4.9
   ]
  },
  "simplify_delay_minutes": [
@@ -1764,5 +1766,7 @@
   "simplify:b289619b-f028-4230-b7a7-6315b92066ef",
   "simplify:2891126a-bf78-4d0d-95f9-5f4050c16463"
  ],
- "board_failures": {}
+ "board_failures": {
+  "greenhouse/xai": 1
+ }
 }
