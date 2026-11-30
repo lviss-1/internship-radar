@@ -1766,7 +1766,5 @@
   "simplify:b289619b-f028-4230-b7a7-6315b92066ef",
   "simplify:2891126a-bf78-4d0d-95f9-5f4050c16463"
  ],
- "board_failures": {
-  "greenhouse/xai": 1
- }
+ "board_failures": {}
 }
