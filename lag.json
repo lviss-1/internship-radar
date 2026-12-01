@@ -1783,5 +1783,7 @@
   "simplify:b251ec7b-f829-40c1-81e0-97f54d07609a",
   "simplify:ca8d0f6e-1308-4c9c-98eb-cff722b94953"
  ],
- "board_failures": {}
+ "board_failures": {
+  "greenhouse/xai": 1
+ }
 }
