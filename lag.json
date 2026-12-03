@@ -757,7 +757,6 @@
   0.0,
   0.0,
   0.0,
-  0.0,
   162.6,
   0.0,
   -1294.9,
@@ -953,7 +952,8 @@
   0.0,
   -1282.6,
   -1067.5,
-  0.0
+  0.0,
+  -1407.2
  ],
  "measured_pairs": [
   "simplify:3f12b8ac-a406-4397-9458-ea07e6d144b3",
@@ -1829,9 +1829,10 @@
   "simplify:809e608d-9d89-4cb1-8bfb-6e2225ed1a2d",
   "simplify:b5748744-edaa-4439-bcc1-8fa6fee42950",
   "simplify:ea96aa99-376c-4dc9-af14-ec3b5bb5fe1c",
-  "simplify:da1913e7-ef1a-4e83-a101-c84476090344"
+  "simplify:da1913e7-ef1a-4e83-a101-c84476090344",
+  "simplify:bcd8fe66-ebf3-4099-a4fa-ffc9ac59f4ea"
  ],
  "board_failures": {
-  "greenhouse/xai": 104
+  "greenhouse/xai": 105
  }
 }
