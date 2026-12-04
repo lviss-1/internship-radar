@@ -260,8 +260,6 @@
  },
  "radar_minutes": {
   "simplify": [
-   278.5,
-   42.9,
    1950.6,
    65.2,
    59.0,
@@ -459,7 +457,9 @@
    63.9,
    1620.5,
    162.5,
-   33.9
+   33.9,
+   1650.4,
+   1650.4
   ],
   "ashby": [
    14.8,
@@ -767,7 +767,6 @@
   ]
  },
  "simplify_delay_minutes": [
-  -1294.9,
   -1296.1,
   -1293.9,
   0.0,
@@ -966,7 +965,8 @@
   0.0,
   0.0,
   10.5,
-  448.5
+  448.5,
+  -146.5
  ],
  "measured_pairs": [
   "simplify:3f12b8ac-a406-4397-9458-ea07e6d144b3",
@@ -1848,9 +1848,10 @@
   "simplify:2e1d1f55-3f32-4441-81c2-9577786ab40b",
   "simplify:6040232d-548e-4e46-b644-b2ebee2abba5",
   "simplify:4fa11a30-dc72-4f73-9b56-7fcde2c04d45",
-  "simplify:42fa7bef-edc6-429a-b9b6-a78f3be35392"
+  "simplify:42fa7bef-edc6-429a-b9b6-a78f3be35392",
+  "simplify:716385b0-344e-48ec-90cc-ca93c0fd3f35"
  ],
  "board_failures": {
-  "greenhouse/xai": 151
+  "greenhouse/xai": 152
  }
 }
