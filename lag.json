@@ -529,7 +529,8 @@
    47.6,
    46.6,
    40.6,
-   28.5
+   28.5,
+   3.9
   ],
   "greenhouse": [
    10.1,
@@ -1850,6 +1851,6 @@
   "simplify:42fa7bef-edc6-429a-b9b6-a78f3be35392"
  ],
  "board_failures": {
-  "greenhouse/xai": 149
+  "greenhouse/xai": 150
  }
 }
