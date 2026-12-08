@@ -16,7 +16,7 @@
  "day": "2026-12-08",
  "day_calls": 1,
  "budget_alert_day": "",
- "heartbeat_day": "2026-12-07",
+ "heartbeat_day": "2026-12-08",
  "alerts_sent": {
   "board_down:greenhouse/xai": "2026-12-08T10:30:30.255918+00:00"
  }
