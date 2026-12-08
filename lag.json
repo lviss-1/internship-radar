@@ -717,7 +717,9 @@
    13.3,
    6.0,
    4.4,
-   3.1
+   3.1,
+   3.6,
+   3.3
   ],
   "lever": [
    1.4,
@@ -1882,6 +1884,6 @@
   "simplify:d2cf16d4-8893-4e05-b6d4-ae77f87d1900"
  ],
  "board_failures": {
-  "greenhouse/xai": 378
+  "greenhouse/xai": 379
  }
 }
