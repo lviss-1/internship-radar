@@ -781,7 +781,6 @@
   ]
  },
  "simplify_delay_minutes": [
-  -1350.1,
   -871.9,
   42.6,
   0.0,
@@ -978,6 +977,7 @@
   -1202.2,
   0.0,
   -1296.9,
+  0.0,
   0.0,
   0.0,
   0.0
@@ -1873,9 +1873,10 @@
   "simplify:327ef407-1cb2-4fbb-a587-71620d7f4924",
   "simplify:8adc349b-716d-4bb4-8254-f61dc378f8c4",
   "simplify:688323ab-1780-40c6-9d48-6c0f34aad34d",
-  "simplify:008acc1e-c173-43c1-aadf-6d555d905d25"
+  "simplify:008acc1e-c173-43c1-aadf-6d555d905d25",
+  "simplify:d2cf16d4-8893-4e05-b6d4-ae77f87d1900"
  ],
  "board_failures": {
-  "greenhouse/xai": 365
+  "greenhouse/xai": 366
  }
 }
