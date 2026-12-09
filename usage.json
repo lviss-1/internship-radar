@@ -1,20 +1,20 @@
 {
  "version": 1,
  "month": "2026-12",
- "month_usd": 0.27311,
+ "month_usd": 0.274411,
  "month_by_kind": {
   "score": {
-   "calls": 477,
-   "metered_calls": 477,
-   "usd": 0.27311,
-   "input_tokens": 634523,
-   "output_tokens": 284002,
+   "calls": 478,
+   "metered_calls": 478,
+   "usd": 0.274411,
+   "input_tokens": 636975,
+   "output_tokens": 285059,
    "cache_read_tokens": 1599001,
-   "cache_write_tokens": 413462
+   "cache_write_tokens": 417681
   }
  },
  "day": "2026-12-08",
- "day_calls": 72,
+ "day_calls": 73,
  "budget_alert_day": "",
  "heartbeat_day": "2026-12-08",
  "alerts_sent": {
