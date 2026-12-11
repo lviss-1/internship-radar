@@ -1924,7 +1924,7 @@
   "simplify:4196743b-38d6-41fe-bbd1-ee4d0d396e84"
  ],
  "board_failures": {
-  "greenhouse/xai": 500,
-  "greenhouse/drivewealth": 19
+  "greenhouse/xai": 501,
+  "greenhouse/drivewealth": 20
  }
 }
