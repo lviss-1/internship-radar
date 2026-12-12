@@ -260,10 +260,6 @@
  },
  "radar_minutes": {
   "simplify": [
-   310.4,
-   267.8,
-   248.2,
-   52.6,
    51.4,
    49.7,
    48.8,
@@ -459,7 +455,11 @@
    508.5,
    62.6,
    51.6,
-   43.3
+   43.3,
+   1500.5,
+   1500.5,
+   1500.5,
+   1500.5
   ],
   "ashby": [
    14.8,
@@ -819,7 +819,6 @@
   ]
  },
  "simplify_delay_minutes": [
-  22.0,
   132.0,
   56.0,
   176.7,
@@ -1012,6 +1011,7 @@
   0.0,
   0.0,
   -1321.6,
+  0.0,
   0.0,
   0.0,
   0.0,
@@ -1935,10 +1935,11 @@
   "simplify:17a85f57-2b51-485d-b818-d7e71a739e42",
   "simplify:d26ae2f9-4cb2-45de-b73c-4ea74fe36739",
   "simplify:0ed9c645-90bc-44f9-8857-d2c36720b5e4",
-  "simplify:13b25bb9-c043-488d-bf92-dee6acd1ef7a"
+  "simplify:13b25bb9-c043-488d-bf92-dee6acd1ef7a",
+  "simplify:a8b66e6f-44df-4b43-98a6-2af923afb717"
  ],
  "board_failures": {
-  "greenhouse/xai": 548,
-  "greenhouse/drivewealth": 67
+  "greenhouse/xai": 549,
+  "greenhouse/drivewealth": 68
  }
 }
