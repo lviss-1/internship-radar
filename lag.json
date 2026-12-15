@@ -260,13 +260,6 @@
  },
  "radar_minutes": {
   "simplify": [
-   556.0,
-   205.2,
-   143.9,
-   117.8,
-   63.4,
-   57.6,
-   52.8,
    45.7,
    38.2,
    36.8,
@@ -459,7 +452,14 @@
    1200.6,
    53.4,
    53.4,
-   48.8
+   48.8,
+   1230.5,
+   1230.5,
+   1230.5,
+   1230.5,
+   233.8,
+   188.3,
+   42.9
   ],
   "ashby": [
    14.8,
@@ -549,7 +549,6 @@
    22.6
   ],
   "greenhouse": [
-   27.8,
    27.6,
    7.2,
    16.2,
@@ -748,7 +747,8 @@
    -0.4,
    2.4,
    24.7,
-   20.2
+   20.2,
+   8.2
   ],
   "lever": [
    1.4,
@@ -822,7 +822,6 @@
   ]
  },
  "simplify_delay_minutes": [
-  454.3,
   172.5,
   60.3,
   21.7,
@@ -1021,7 +1020,8 @@
   162.3,
   -1141.6,
   -32.5,
-  0.0
+  0.0,
+  -1027.9
  ],
  "measured_pairs": [
   "simplify:3f12b8ac-a406-4397-9458-ea07e6d144b3",
@@ -1945,10 +1945,11 @@
   "simplify:1db1012e-71c6-49b5-9a0e-3399dce55cea",
   "simplify:1bacc6db-04d9-47aa-a2ed-bfaf28da58af",
   "simplify:c51b1349-db9b-4254-ad29-b6824205d853",
-  "simplify:5e81a85a-92fb-4a58-8c19-201f3218a793"
+  "simplify:5e81a85a-92fb-4a58-8c19-201f3218a793",
+  "simplify:808e23f0-18a9-4ffc-9941-a13033c1a2b9"
  ],
  "board_failures": {
-  "greenhouse/xai": 737,
-  "greenhouse/drivewealth": 256
+  "greenhouse/xai": 738,
+  "greenhouse/drivewealth": 257
  }
 }
