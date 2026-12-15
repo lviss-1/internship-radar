@@ -260,11 +260,6 @@
  },
  "radar_minutes": {
   "simplify": [
-   1470.6,
-   1470.6,
-   1470.6,
-   1470.6,
-   1470.6,
    556.0,
    205.2,
    143.9,
@@ -459,7 +454,12 @@
    990.5,
    990.5,
    1019.4,
-   54.0
+   54.0,
+   1200.6,
+   1200.6,
+   53.4,
+   53.4,
+   48.8
   ],
   "ashby": [
    14.8,
@@ -1948,7 +1948,7 @@
   "simplify:5e81a85a-92fb-4a58-8c19-201f3218a793"
  ],
  "board_failures": {
-  "greenhouse/xai": 736,
-  "greenhouse/drivewealth": 255
+  "greenhouse/xai": 737,
+  "greenhouse/drivewealth": 256
  }
 }
