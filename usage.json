@@ -13,12 +13,12 @@
    "cache_write_tokens": 675040
   }
  },
- "day": "2026-12-14",
- "day_calls": 91,
+ "day": "2026-12-15",
+ "day_calls": 0,
  "budget_alert_day": "",
  "heartbeat_day": "2026-12-14",
  "alerts_sent": {
-  "board_down:greenhouse/xai": "2026-12-14T22:30:33.540324+00:00",
+  "board_down:greenhouse/xai": "2026-12-15T05:00:42.504888+00:00",
   "board_down:greenhouse/drivewealth": "2026-12-15T03:00:34.587058+00:00"
  }
 }
