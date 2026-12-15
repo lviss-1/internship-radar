@@ -545,7 +545,8 @@
    4.3,
    25.2,
    28.9,
-   28.1
+   28.1,
+   22.6
   ],
   "greenhouse": [
    27.8,
@@ -1947,7 +1948,7 @@
   "simplify:5e81a85a-92fb-4a58-8c19-201f3218a793"
  ],
  "board_failures": {
-  "greenhouse/xai": 731,
-  "greenhouse/drivewealth": 250
+  "greenhouse/xai": 732,
+  "greenhouse/drivewealth": 251
  }
 }
