@@ -1952,7 +1952,15 @@
   "simplify:3423c025-fa2a-411c-aea9-26425e5a0136"
  ],
  "board_failures": {
-  "greenhouse/xai": 784,
-  "greenhouse/drivewealth": 303
+  "greenhouse/xai": 785,
+  "greenhouse/drivewealth": 304,
+  "greenhouse/bracebridgecapital": 1,
+  "greenhouse/cariadinc": 1,
+  "greenhouse/celonis": 1,
+  "greenhouse/divergent": 1,
+  "greenhouse/energysolutionsinternships": 1,
+  "greenhouse/enova": 1,
+  "greenhouse/eqtcorporation": 1,
+  "greenhouse/fiveringsllc": 1
  }
 }
