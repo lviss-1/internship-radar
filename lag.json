@@ -549,9 +549,6 @@
    22.6
   ],
   "greenhouse": [
-   25.4,
-   20.6,
-   23.4,
    26.8,
    10.2,
    2.1,
@@ -748,7 +745,10 @@
    8.2,
    2.3,
    1.7,
-   3.3
+   3.3,
+   29.8,
+   27.9,
+   14.0
   ],
   "lever": [
    1.4,
@@ -1952,15 +1952,7 @@
   "simplify:3423c025-fa2a-411c-aea9-26425e5a0136"
  ],
  "board_failures": {
-  "greenhouse/xai": 785,
-  "greenhouse/drivewealth": 304,
-  "greenhouse/bracebridgecapital": 1,
-  "greenhouse/cariadinc": 1,
-  "greenhouse/celonis": 1,
-  "greenhouse/divergent": 1,
-  "greenhouse/energysolutionsinternships": 1,
-  "greenhouse/enova": 1,
-  "greenhouse/eqtcorporation": 1,
-  "greenhouse/fiveringsllc": 1
+  "greenhouse/xai": 786,
+  "greenhouse/drivewealth": 305
  }
 }
