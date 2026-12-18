@@ -262,7 +262,6 @@
   "simplify": [
    60.9,
    60.9,
-   60.9,
    1620.6,
    63.2,
    62.7,
@@ -459,7 +458,8 @@
    49.5,
    47.9,
    47.7,
-   53.2
+   53.2,
+   623.8
   ],
   "ashby": [
    14.8,
@@ -1970,7 +1970,7 @@
   "simplify:6d93b3ba-9bf4-4864-96da-53335f57d81c"
  ],
  "board_failures": {
-  "greenhouse/xai": 870,
-  "greenhouse/drivewealth": 389
+  "greenhouse/xai": 871,
+  "greenhouse/drivewealth": 390
  }
 }
