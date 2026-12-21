@@ -1980,15 +1980,7 @@
   "simplify:4bf106f2-2cbd-4750-802f-c5cac3d408e8"
  ],
  "board_failures": {
-  "greenhouse/xai": 1045,
-  "greenhouse/drivewealth": 564,
-  "greenhouse/atoms": 1,
-  "greenhouse/bluelabsanalyticsinc": 1,
-  "greenhouse/c3ascend": 1,
-  "greenhouse/crystaldynamics": 1,
-  "greenhouse/dvtrading": 1,
-  "greenhouse/eulerity": 1,
-  "greenhouse/icapitalnetwork": 1,
-  "greenhouse/idmeuniversityrecruiting": 1
+  "greenhouse/xai": 1046,
+  "greenhouse/drivewealth": 565
  }
 }
