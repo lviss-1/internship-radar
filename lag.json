@@ -835,7 +835,6 @@
   ]
  },
  "simplify_delay_minutes": [
-  -165.1,
   0.0,
   0.0,
   0.0,
@@ -1034,6 +1033,7 @@
   126.1,
   -1343.7,
   -1062.1,
+  0.0,
   0.0
  ],
  "measured_pairs": [
@@ -1993,10 +1993,11 @@
   "simplify:0c74a352-4296-467a-9bcb-81c9ed7c8465",
   "simplify:3896a5d8-3c0f-4f45-a540-98509898a240",
   "simplify:6dd71018-be4f-4b4b-9a70-73db28cf8ee9",
-  "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097"
+  "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
+  "simplify:d3af0300-2077-4790-9f23-7c79574fe393"
  ],
  "board_failures": {
-  "greenhouse/xai": 1268,
-  "greenhouse/drivewealth": 787
+  "greenhouse/xai": 1269,
+  "greenhouse/drivewealth": 788
  }
 }
