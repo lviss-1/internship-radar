@@ -832,7 +832,8 @@
    21.8,
    7.0,
    17.1,
-   12.7
+   12.7,
+   16.3
   ]
  },
  "simplify_delay_minutes": [
@@ -1998,7 +1999,7 @@
   "simplify:d3af0300-2077-4790-9f23-7c79574fe393"
  ],
  "board_failures": {
-  "greenhouse/xai": 1459,
-  "greenhouse/drivewealth": 978
+  "greenhouse/xai": 1460,
+  "greenhouse/drivewealth": 979
  }
 }
