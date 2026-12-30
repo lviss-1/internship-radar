@@ -18,7 +18,7 @@
  "budget_alert_day": "",
  "heartbeat_day": "2026-12-29",
  "alerts_sent": {
-  "board_down:greenhouse/xai": "2026-12-29T21:30:32.499413+00:00",
+  "board_down:greenhouse/xai": "2026-12-30T03:30:35.387815+00:00",
   "board_down:greenhouse/drivewealth": "2026-12-30T01:00:36.917529+00:00"
  }
 }
