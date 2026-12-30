@@ -556,7 +556,8 @@
    13.3,
    8.1,
    3.0,
-   16.8
+   16.8,
+   17.3
   ],
   "greenhouse": [
    2.0,
@@ -842,7 +843,6 @@
   0.0,
   0.0,
   0.0,
-  0.0,
   -1093.2,
   -1015.4,
   -1277.1,
@@ -1036,7 +1036,8 @@
   -1343.7,
   -1062.1,
   0.0,
-  0.0
+  0.0,
+  -112136.5
  ],
  "measured_pairs": [
   "simplify:3f12b8ac-a406-4397-9458-ea07e6d144b3",
@@ -1996,10 +1997,11 @@
   "simplify:3896a5d8-3c0f-4f45-a540-98509898a240",
   "simplify:6dd71018-be4f-4b4b-9a70-73db28cf8ee9",
   "simplify:0faab56f-dd55-4f60-adb7-19e64b54f097",
-  "simplify:d3af0300-2077-4790-9f23-7c79574fe393"
+  "simplify:d3af0300-2077-4790-9f23-7c79574fe393",
+  "simplify:4cd89228-5cf0-4015-8a13-f56507d88e39"
  ],
  "board_failures": {
-  "greenhouse/xai": 1515,
-  "greenhouse/drivewealth": 1034
+  "greenhouse/xai": 1516,
+  "greenhouse/drivewealth": 1035
  }
 }
