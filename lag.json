@@ -2005,7 +2005,8 @@
   "simplify:4ffc06ee-80d7-4698-aec2-949646b0499a"
  ],
  "board_failures": {
-  "greenhouse/xai": 1617,
-  "greenhouse/drivewealth": 1136
+  "greenhouse/xai": 1618,
+  "greenhouse/drivewealth": 1137,
+  "lever/veeva": 1
  }
 }
